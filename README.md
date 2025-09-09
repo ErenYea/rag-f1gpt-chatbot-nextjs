@@ -159,7 +159,7 @@ Note: These observations are not a formal benchmark. Results depend on retrieval
 
 ## 📜 License
 
-[MIT License](./LICENSE) © 2025 Muhammad Huzaifa
+[MIT License](./LICENSE) © 2025 Hamza Ali Khan
 
 ---
 
